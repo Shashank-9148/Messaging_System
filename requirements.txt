@@ -1,0 +1,6 @@
+flask
+celery
+rabbitmq-server
+gunicorn
+smtplib
+python-dotenv
